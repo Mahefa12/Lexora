@@ -1,0 +1,75 @@
+{
+    "categories": [
+        {
+            "id": "website",
+            "title": "Web Development",
+            "description": "Next-gen websites with immersive experiences.",
+            "icon": "Globe"
+        },
+        {
+            "id": "ai-receptionist",
+            "title": "AI Solutions",
+            "description": "Automate your workflow with intelligent agents.",
+            "icon": "Bot"
+        },
+        {
+            "id": "custom",
+            "title": "Custom Engineering",
+            "description": "Bespoke software solutions for complex problems.",
+            "icon": "Code"
+        }
+    ],
+    "products": [
+        {
+            "id": "website",
+            "name": "Web Platforms",
+            "description": "Lexora builds high-performance, conversion‑focused web platforms tailored to your brand.",
+            "category": "website",
+            "tiers": {
+                "Basic": {
+                    "label": "Starter",
+                    "price": 999,
+                    "features": [
+                        "Single marketing page",
+                        "Responsive design",
+                        "Core SEO setup",
+                        "Contact form"
+                    ]
+                },
+                "Pro": {
+                    "label": "Professional",
+                    "price": 2499,
+                    "features": [
+                        "Multi‑page site (up to 5)",
+                        "CMS integration",
+                        "Motion & micro‑interactions",
+                        "Analytics & events"
+                    ]
+                },
+                "Enterprise": {
+                    "label": "Empire",
+                    "price": 4999,
+                    "features": [
+                        "Unlimited pages",
+                        "Custom backend",
+                        "AI integration",
+                        "Priority support"
+                    ]
+                }
+            }
+        },
+        {
+            "id": "ai-receptionist",
+            "name": "AI Receptionist",
+            "description": "Intelligent voice and chat agents that automate customer interactions 24/7.",
+            "category": "ai-receptionist",
+            "price": 1500,
+            "features": [
+                "Natural language understanding",
+                "24/7 availability",
+                "CRM integration",
+                "Voice & text support"
+            ]
+        }
+    ]
+}
